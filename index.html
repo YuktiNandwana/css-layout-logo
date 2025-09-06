@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layout Assignment</title>
+  <style>
+    body {
+      background: #f8f8e7; /* light background */
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    .header, .footer {
+      background: #a8a76d;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+    }
+    .header div, .footer div {
+      width: 40px;
+      height: 40px;
+      background: #5a5a33;
+    }
+    .footer {
+      justify-content: center;
+      gap: 15px;
+    }
+    .container {
+      display: flex;
+      margin: 10px;
+    }
+    .sidebar {
+      width: 200px;
+      background: #a8a76d;
+      height: 400px;
+    }
+    .main {
+      flex: 1;
+      margin-left: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .main div {
+      background: #a8a76d;
+      flex: 1;
+      height: 100px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <div></div>
+    <div></div>
+  </div>
+
+  <!-- Main Section -->
+  <div class="container">
+    <div class="sidebar"></div>
+    <div class="main">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+
+</body>
+</html>
